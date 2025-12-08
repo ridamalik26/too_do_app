@@ -1,16 +1,5 @@
-# too_do_app
+✅ To-Do App (Clean UI/UX):
 
-A new Flutter project.
+A simple yet beautifully designed To-Do App focused on clean UI/UX and smooth task management. Users can easily add, update, and delete tasks through a minimal and responsive interface. This project showcases improved design, layout balance, and interactive elements compared to a basic notes app.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
